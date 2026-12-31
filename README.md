@@ -37,7 +37,7 @@ Pra tirar essa ideia do papel rápido e sem enrolação, o plano de ataque tá d
 * ✅ **Acesso direto ao Arena.ai** integrado no editor.
 * ✅ **Claude Sonnet 5.6 original** rodando livre pra você codar sem limites.
 * ✅ **Autonomia no PC:** a IA cria pastas, escreve código, instala dependências e testa o projeto pra você.
-* ✅ **Feito de dev pra dev:** feito na correria boa do dia 31/12/2026 pra fortalecer a comunidade e o bonde do **SpikerHAK**.
+* ✅ **Feito de dev pra dev:** feito na correria boa do dia 31/12/2026.
 
 ---
 
