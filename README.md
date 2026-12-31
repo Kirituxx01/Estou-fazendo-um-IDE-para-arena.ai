@@ -43,8 +43,8 @@ Pra tirar essa ideia do papel rápido e sem enrolação, o plano de ataque tá d
 
 ## 📅 Status do Projeto
 * [x] Repositório criado no dia 31/12/2026
-* [ ] Estrutura base da interface do IDE
-* [ ] Conexão com o Arena.ai e ativação do Claude Sonnet 5.6
+* [x] Estrutura base da interface do IDE
+* [x] Conexão com o Arena.ai e ativação do Claude Sonnet 5.6
 * [ ] Permissão de leitura/escrita de arquivos no PC
 * [ ] Primeira versão pública liberada pra rapaziada
 
