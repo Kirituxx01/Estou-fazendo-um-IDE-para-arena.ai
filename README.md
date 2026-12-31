@@ -1,7 +1,7 @@
 # 🚀 IDE para Arena.ai (Claude Sonnet 5.6 Liberado!)
 
 Fala rapaziada! Seguinte: **eu tô fazendo um IDE para o Arena.ai**.
-
+https://discord.gg/T5GevGcCej
 Pra quem não tá ligado, um IDE é aquela ferramenta braba onde as IAs conseguem mexer direto no seu PC, criar arquivos, rodar comandos e codar junto com você. No caso do **Arena.ai**, eles não tão me pagando nada por isso, mas me pediram pra fazer — então hoje, **dia 31/12/2026**, eu decidi meter a cara e construir esse negócio o mais rápido possível pra publicar pra vocês e pra toda rpz!
 
 E já deixo o aviso logo de cara: **Claude Sonnet 5.6 grátis pra vocês**. Não é modelo genérico, não é cópia nem nada parecido... **é o original hein 👀**.
